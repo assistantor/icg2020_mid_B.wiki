@@ -5,6 +5,8 @@
 * ← (LeftArrow)　： 向左旋轉Jib(逆時針旋轉Jib)
 * → (RightArrow) ： 向右旋轉Jib(順時針旋轉Jib)
 
+![Jib rotation](https://github.com/assistantor/icg2020_mid_B/blob/master/gif/JibRotation.gif)
+
 ```
 Class CraneGame
 
@@ -31,6 +33,8 @@ Class CraneGame
 透過Rigidbody之AddRelativeForce對trolley施力。
 * ↑ (UpArrow) 　： 向前推動trolley(對trolley施力)
 * ↓ (DownArrow)  ： 向後推動trolley(對trolley施力)
+
+![Trolley movement](https://github.com/assistantor/icg2020_mid_B/blob/master/gif/TrolleyMove.gif)
 
 ```
 Class CraneGame
@@ -70,6 +74,8 @@ Class CraneGame
 * Z　： 伸長cable放下hook
 * X　： 收短cable升起hook
 
+![Hook movement](https://github.com/assistantor/icg2020_mid_B/blob/master/gif/HookMove.gif)
+
 ```
 Class CraneGame
 
@@ -107,6 +113,8 @@ Class CraneGame
 ### 輔助線段顯示
 * C　： 按下時顯示。
 
+![Detect assistance](https://github.com/assistantor/icg2020_mid_B/blob/master/gif/DetectAssistance.gif)
+
 ```
 Class CraneGame
 
@@ -126,6 +134,8 @@ Class CraneGame
 
 ### [偵測物件](https://github.com/assistantor/icg2020_mid_B/wiki/Event-and-Interaction)
 自動偵測hook下方是否有可以吊起之物件
+
+![Detect](https://github.com/assistantor/icg2020_mid_B/blob/master/gif/Detect.gif)
 
 ```
 class CraneGame
@@ -168,6 +178,8 @@ class CraneGame
 ### [吊起/放開物件](https://github.com/assistantor/icg2020_mid_B/wiki/Event-and-Interaction)
 吊起時生成Configurable joint，並透過Line Renderer顯示。放開時反之。
 * Space　： 偵測到有可吊起之物件後才能觸發吊起，吊起後再次按下則為放開。
+
+![Attach and detach](https://github.com/assistantor/icg2020_mid_B/blob/master/gif/AttachDetach.gif)
 
 ```
 Class CraneGame
@@ -232,6 +244,8 @@ Class CraneGame
 * 上方數字1：切換自由鏡頭
 * 上方數字2：切換塔吊鏡頭
 
+![Camera select](https://github.com/assistantor/icg2020_mid_B/blob/master/gif/CameraSelect.gif)
+
 ## 自由鏡頭
 預設為初始鏡頭，可自由移動，且能自由旋轉視角。
 
@@ -242,6 +256,8 @@ Class CraneGame
 * D　： 向右方移動
 * Q　： 向上方移動
 * E　： 向下方移動
+
+![Free camera movement](https://github.com/assistantor/icg2020_mid_B/blob/master/gif/CameraFreeMove.gif)
 
 ```
 Class CameraEntity
@@ -282,6 +298,8 @@ Class CameraEntity
 ### 旋轉視角
 * 滑鼠左鍵　： 按下時拖曳旋轉
 
+![Free camera rotation](https://github.com/assistantor/icg2020_mid_B/blob/master/gif/CameraFreeRotation.gif)
+
 ```
 Class CameraEntity
 
@@ -315,6 +333,8 @@ Class CameraEntity
 * S　： 向下旋轉
 * A　： 向左旋轉
 * D　： 向右旋轉
+
+![Fixed camera rotation](https://github.com/assistantor/icg2020_mid_B/blob/master/gif/CameraFixedRotation.gif)
 
 ```
 Class CameraEntity
