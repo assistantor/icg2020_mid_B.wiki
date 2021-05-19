@@ -18,4 +18,4 @@ b06501064 陳皇佐 ／ r09521516 許苡蕾
 * 訊息介面 [Message and UI](https://github.com/assistantor/icg2020_mid_B/wiki/Message-and-UI)
 * 其他 [Others](https://github.com/assistantor/icg2020_mid_B/wiki/Others)  
 
-![Play](https://github.com/assistantor/icg2020_mid_B/project_B/Wiki/homepage.mp4)
+![Play](https://github.com/assistantor/icg2020_mid_B/project_B/wiki/ezgif.com-video-to-gif.gif)
