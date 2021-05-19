@@ -16,6 +16,5 @@ b06501064 陳皇佐 ／ r09521516 許苡蕾
 * 地圖規劃 [Map Design](https://github.com/assistantor/icg2020_mid_B/wiki/Map-Design)  
 * 分數判定 [Scoreboard Mechanism](https://github.com/assistantor/icg2020_mid_B/wiki/Scoreboard-Mechanism)
 * 訊息介面 [Message and UI](https://github.com/assistantor/icg2020_mid_B/wiki/Message-and-UI)
-* 其他 [Others](https://github.com/assistantor/icg2020_mid_B/wiki/Others)  
 
 ![Play](https://github.com/assistantor/icg2020_mid_B/blob/68f60670a7e78cbf495b2f37a38c9666dc2df296/project%20B/wiki/ezgif.com-video-to-gif.gif)
