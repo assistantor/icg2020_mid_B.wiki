@@ -17,3 +17,5 @@ b06501064 陳皇佐 ／ r09521516 許苡蕾
 * 分數判定 [Scoreboard Mechanism](https://github.com/assistantor/icg2020_mid_B/wiki/Scoreboard-Mechanism)
 * 訊息介面 [Message and UI](https://github.com/assistantor/icg2020_mid_B/wiki/Message-and-UI)
 * 其他 [Others](https://github.com/assistantor/icg2020_mid_B/wiki/Others)  
+
+![Play](https://github.com/assistantor/icg2020_mid_B/blob/d18a76b9d0ec284dfca3e25af06005f02962ec79/project%20B/Wiki/homepage.mp4)
