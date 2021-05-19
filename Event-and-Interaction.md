@@ -1,5 +1,41 @@
+# 生成物件
+* 開始時生成
+
+![Game set](https://github.com/assistantor/icg2020_mid_B/blob/master/gif/GameSet.gif)
+
+```
+class PrimitivesGenerator
+
+    void GeneratePrimitives (GameObject primitives, int count)
+    {
+        Vector3 pos;
+        for (int i = 0; i < count; i++)
+        {
+            pos = new Vector3(
+                Random.Range(-m_Dimention.x, m_Dimention.x),
+                5f,
+                Random.Range(-m_Dimention.y, m_Dimention.y));
+            
+            if(pos.x > 4 && pos.z > 4)
+            {
+                i--;
+                continue;
+            }
+
+            var primitiveIns = GameObject.Instantiate(primitives);
+            primitiveIns.transform.localPosition = pos;
+
+            float scale = 0.05f*Random.Range(2, SCALE_LIMIT);
+            primitiveIns.transform.localScale = new Vector3(scale, scale, scale);
+            primitiveIns.name = primitives.name + " " + (i + 1);
+
+            m_Entities.Add(primitiveIns.GetComponent<Entity>());
+        }
+    }
+```
+
 # 事件
-透過CraneGameScene反映CraneGame及Entity之事件。
+* 透過CraneGameScene反映CraneGame及Entity之事件。
 
 ```
 class CraneGameScene
@@ -165,5 +201,5 @@ class CraneGameScene
 
 ***
 
-> [Back to Top](https://github.com/assistantor/icg2020_mid_B/wiki/Event-and-Interaction#事件)
+> [Back to Top](https://github.com/assistantor/icg2020_mid_B/wiki/Event-and-Interaction#生成物件)
 > > 撰寫人：陳皇佐
