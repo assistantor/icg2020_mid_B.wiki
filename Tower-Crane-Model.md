@@ -52,4 +52,9 @@
 
 ![crane model](https://github.com/assistantor/icg2020_mid_B/blob/master/picture/crane-model.png)
 
-## [模型控制](https://github.com/assistantor/icg2020_mid_B/wiki/Tower-Crane-and-Camera-Control#模型控制)
+## [模型控制](https://github.com/assistantor/icg2020_mid_B/wiki/Tower-Crane-and-Camera-Control#模型設置)
+
+***
+
+> [Back to Top](https://github.com/assistantor/icg2020_mid_B/wiki/Tower-Crane-Model#總覽)
+> > 撰寫人：陳皇佐
