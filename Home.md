@@ -14,5 +14,6 @@ b06501064 陳皇佐 ／ r09521516 許苡蕾
 * 塔吊與鏡頭控制 [Tower Crane and Camera Control](https://github.com/assistantor/icg2020_mid_B/wiki/Tower-Crane-and-Camera-Control)  
 * 事件與互動機制 [Event and Interaction](https://github.com/assistantor/icg2020_mid_B/wiki/Event-and-Interaction)  
 * 地圖規劃 [Map Design](https://github.com/assistantor/icg2020_mid_B/wiki/Map-Design)  
-* 分數判定 [Scoreboard Mechanism](https://github.com/assistantor/icg2020_mid_B/wiki/Scoreboard-Mechanism)  
+* 分數判定 [Scoreboard Mechanism](https://github.com/assistantor/icg2020_mid_B/wiki/Scoreboard-Mechanism)
+* 訊息介面 [Message and UI](https://github.com/assistantor/icg2020_mid_B/wiki/Message-and-UI)
 * 其他 [Others](https://github.com/assistantor/icg2020_mid_B/wiki/Others)  
