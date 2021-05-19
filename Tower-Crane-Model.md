@@ -19,7 +19,7 @@
 >>> 
 >>>> trolley
 >>>> * Mesh Renderer 
->>>> * Rigidbody (not use gravity, is not kinematic, use Addforce to control the movement)
+>>>> * Rigidbody (not use gravity, is not kinematic, use Addforce to control the movement, set Drag = 1)
 >>>>> trolley joint 1
 >>>>> * Rigidbody (use gravity, is kinematic) 
 >>>>> * Configurable Joint (Control the trolley-to-hook cable length)
@@ -50,7 +50,7 @@
 >>>>>> assistance line
 >>>>>> * Line Renderer (Let the assistance line from the hook downward to the floor be visible)
 
-![crane model](https://github.com/assistantor/icg2020_mid_B/blob/master/picture/crane-model.png)
+![crane model](https://github.com/assistantor/icg2020_mid_B/blob/master/picture/crane%20model.png)
 
 ## [模型控制](https://github.com/assistantor/icg2020_mid_B/wiki/Tower-Crane-and-Camera-Control#模型控制)
 
