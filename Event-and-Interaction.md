@@ -165,5 +165,5 @@ class CraneGameScene
 
 ***
 
-> [Back to Top](https://github.com/assistantor/icg2020_mid_B/wiki/Tower-Crane-Model#模型設置)
+> [Back to Top](https://github.com/assistantor/icg2020_mid_B/wiki/Event-and-Interaction#事件)
 > > 撰寫人：陳皇佐
