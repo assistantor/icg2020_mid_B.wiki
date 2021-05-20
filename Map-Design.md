@@ -8,7 +8,7 @@
   
 * 計分區  
 > 計分區地面設置Rigidbody，紅蘿蔔可放置地面上，柵欄設置BoxCollider。  
-> 計分區上層空間設置Cube，作為計分方式。詳見[ScoreBoard Machenism](https://github.com/assistantor/icg2020_mid_B.wiki.git)  
+> 計分區上層空間設置Cube，作為計分方式。詳見 [Scoreboard Mechanism](https://github.com/assistantor/icg2020_mid_B.wiki.git)。   
   
 ![map 2](https://github.com/assistantor/icg2020_mid_B/blob/master/picture/map2.png)
 
