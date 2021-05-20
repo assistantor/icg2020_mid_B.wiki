@@ -30,8 +30,8 @@
 >> * Mesh Renderer (the part of meat)
   
 ### 模型顏色  
-葉子部分設定Mesh Renderer做出顏色變化。
-  
+葉子部分設定Mesh Renderer做出顏色互動變化。  
+>　　原始顏色　　　黃/被偵測到可選擇　　　青/被吊起　　　 　 綠/計分區中　 　　　紅/範圍外
 <img src="https://github.com/assistantor/icg2020_mid_B/blob/147c9bb9bda39a3f47d8894d7a694bb5e0ee058e/picture/carrotorigin.png" width="150" height="200"/>  
 <img src="https://github.com/assistantor/icg2020_mid_B/blob/147c9bb9bda39a3f47d8894d7a694bb5e0ee058e/picture/carrotyellow.png" width="150" height="200"/>
 <img src="https://github.com/assistantor/icg2020_mid_B/blob/147c9bb9bda39a3f47d8894d7a694bb5e0ee058e/picture/carrotcyan.png" width="150" height="200"/>
