@@ -135,7 +135,7 @@ Class CraneGame
 ### [偵測物件](https://github.com/assistantor/icg2020_mid_B/wiki/Event-and-Interaction)
 自動偵測hook下方是否有可以吊起之物件
 
-![Detect](https://github.com/assistantor/icg2020_mid_B/blob/master/gif/Detect.gif)
+![Detect](https://github.com/assistantor/icg2020_mid_B/blob/master/gif/detect.gif)
 
 ```
 class CraneGame
