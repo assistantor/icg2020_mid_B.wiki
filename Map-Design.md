@@ -31,12 +31,12 @@
   
 ### 模型顏色  
 葉子部分設定Mesh Renderer做出顏色變化。
-
-![Original](https://github.com/assistantor/icg2020_mid_B/blob/147c9bb9bda39a3f47d8894d7a694bb5e0ee058e/picture/carrotorigin.png)
-![Yellow](https://github.com/assistantor/icg2020_mid_B/blob/147c9bb9bda39a3f47d8894d7a694bb5e0ee058e/picture/carrotyellow.png)
-![Cyan](https://github.com/assistantor/icg2020_mid_B/blob/147c9bb9bda39a3f47d8894d7a694bb5e0ee058e/picture/carrotcyan.png)
-![Green](https://github.com/assistantor/icg2020_mid_B/blob/147c9bb9bda39a3f47d8894d7a694bb5e0ee058e/picture/carrotgreen.png)
-![Red](https://github.com/assistantor/icg2020_mid_B/blob/147c9bb9bda39a3f47d8894d7a694bb5e0ee058e/picture/carrotred.png)
+  
+<img src="https://github.com/assistantor/icg2020_mid_B/blob/147c9bb9bda39a3f47d8894d7a694bb5e0ee058e/picture/carrotorigin.png" width="180" height="240"/>  
+<img src="https://github.com/assistantor/icg2020_mid_B/blob/147c9bb9bda39a3f47d8894d7a694bb5e0ee058e/picture/carrotyellow.png" width="180" height="240"/>
+<img src="https://github.com/assistantor/icg2020_mid_B/blob/147c9bb9bda39a3f47d8894d7a694bb5e0ee058e/picture/carrotcyan.png" width="180" height="240"/>
+<img src="https://github.com/assistantor/icg2020_mid_B/blob/147c9bb9bda39a3f47d8894d7a694bb5e0ee058e/picture/carrotgreen.png" width="180" height="240"/>
+<img src="https://github.com/assistantor/icg2020_mid_B/blob/147c9bb9bda39a3f47d8894d7a694bb5e0ee058e/picture/carrotred.png" width="180" height="240"/>
 
 ***
 
