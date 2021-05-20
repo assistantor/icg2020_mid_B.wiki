@@ -1,21 +1,18 @@
 # 指定區域
 
-> Score Space
->> Base Cube (50)
+Score Space
+>1. Base Cube (50)  
 >> * Box Collider (is Trigger)
->>> bottom
->>> * Mesh Collider
+>>> bottom - Mesh Collider
 >>> 
->>> wall
->>> * Mesh Collider
+>>> wall - Mesh Collider
 >>> 
->>> fence
->>> * Box Collider
+>>> fence - Box Collider
 >> 
->> Second Cube (100)
+>2. Second Cube (100)
 >> * Box Collider (is Trigger)
 >> 
->> Third Cube (200)
+>3. Third Cube (200)
 >> * Box Collider (is Trigger)
 
 ![Assigned area](https://github.com/assistantor/icg2020_mid_B/blob/master/picture/ScoreBase.png)
@@ -24,7 +21,8 @@
 * 50分 (y = 0.01 ~ 3.01) 
 * 100分(y = 3.51 ~ 9.51) 
 * 200分(y = 10.01 ~ 12.01) 
-
+  
+  
 ## 得分判定
 
 #### 觸發機制
@@ -139,7 +137,8 @@ Class Entity
         }
     }
 ```
-
+   
+   
 ## 特殊情況 - [物件脫離場域](https://github.com/assistantor/icg2020_mid_B/wiki/Event-and-Interaction#handleonentityaway-%E7%89%A9%E4%BB%B6%E9%9B%A2%E9%96%8B%E5%A0%B4%E5%9F%9F)
 * 銷毀該物件
 * 扣除100分，並在計分板上短暫以紅色標示
