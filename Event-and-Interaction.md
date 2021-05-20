@@ -35,8 +35,9 @@ class PrimitivesGenerator
 ```
 
 # 事件
-* 透過CraneGameScene反映CraneGame及Entity之事件。
-
+* 透過CraneGameScene反映CraneGame及Entity之事件。  
+* 存取葉子物件原始顏色。  
+  
 ```
 class CraneGameScene
 
@@ -58,13 +59,13 @@ class CraneGameScene
         m_Game.OnEntityAttached += HandleOnEntityAttached;
         m_Game.OnEntityDetached += HandleOnEntityDetached;
     }
-```
+```  
   
   
 ## CraneGame定義之事件
 
 #### HandleOnEntitySelected 物件可選取
-* 使物件呈現黃色
+* 在設定範圍內偵測到可選取之物體，使其葉子物件呈現黃色
 
 ```
 class CraneGameScene
@@ -78,8 +79,8 @@ class CraneGameScene
   
   
 #### HandleOnEntityDeselected 物件不可選取
-* 使物件變回
-
+* 使物件變回原始顏色  
+  
 ```
 class CraneGameScene
 
@@ -90,11 +91,11 @@ class CraneGameScene
     }
 ```
 
-![Detect](https://github.com/assistantor/icg2020_mid_B/blob/master/gif/Detect.gif)
+![Detect](https://github.com/assistantor/icg2020_mid_B/blob/master/gif/detect.gif)
   
   
 #### HandleOnEntityAttached 吊起物件
-* 當物件不在得分區域內時，使物件呈現淡藍色
+* 吊起物件時使物件呈現淡藍色，當物件在得分區域內時呈現綠色表示得分，若移開得分區域則變回原始顏色  
 * 在UI上顯示成功吊起物件之文字訊息
 
 ```
@@ -110,8 +111,8 @@ class CraneGameScene
    
   
 #### HandleOnEntityDetached 放開物件
-* 當物件不在得分區域內時，使物件變回
-* 在UI上顯示放開物件之文字訊息
+* 當物件不在得分區域內時，使物件變回原始顏色  
+* 在UI上顯示放開物件之文字訊息  
 
 ```
 class CraneGameScene
@@ -125,12 +126,12 @@ class CraneGameScene
     }
 ```  
 
-![Attach and Detach](https://github.com/assistantor/icg2020_mid_B/blob/master/gif/AttachDetach.gif)  
+![Attach and Detach](https://github.com/assistantor/icg2020_mid_B/blob/master/gif/attach.gif)  
   
   
 #### HandleOnMessageAdded 顯示訊息
-* 在UI上顯示訊息
-
+* 在UI上顯示訊息  
+  
 ```
 class CraneGameScene
     
@@ -144,9 +145,9 @@ class CraneGameScene
 ## Entity定義之物件
 
 #### HandleOnEntityIn 物件進入得分區域
-* 使物件呈現綠色
-* 在UI上顯示成功放入指定區域之文字訊息
-
+* 使葉子物件呈現綠色  
+* 在UI上顯示成功放入指定區域之文字訊息  
+  
 ```
 class CraneGameScene
     
@@ -160,9 +161,9 @@ class CraneGameScene
   
   
 #### HandleOnEntityOut 物件離開得分區域
-* 使物件變回
-* 在UI上顯示離開指定區域之文字訊息
-* 使記分板短暫以紅色警示
+* 使物件變回原始顏色  
+* 在UI上顯示離開指定區域之文字訊息  
+* 使記分板短暫以紅色警示  
 
 ```
 class CraneGameScene
@@ -179,7 +180,7 @@ class CraneGameScene
 * 扣除100分
 * 在UI上顯示離開場域之文字訊息
 * 使記分板短暫以紅色警示
-
+  
 ```
 class CraneGameScene
     
